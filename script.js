@@ -1218,3 +1218,64 @@ function drawMesh() {
 
 drawMesh();
 
+
+/* ======================================
+   EXPERIENCE IMAGE SWITCHER
+====================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const experienceItems = document.querySelectorAll(
+        ".experience-item"
+    );
+
+    const experienceImage = document.getElementById(
+        "experienceImage"
+    );
+
+    if (!experienceImage || !experienceItems.length) {
+        return;
+    }
+
+    experienceItems.forEach((item) => {
+
+        item.addEventListener("toggle", () => {
+
+            // Меняем фотографию только при раскрытии
+            if (!item.open) return;
+
+            const newImage = item.dataset.image;
+
+            if (!newImage) return;
+
+            // Если фотография уже отображается,
+            // ничего не делаем
+            if (experienceImage.getAttribute("src") === newImage) {
+                return;
+            }
+
+            // Загружаем новую фотографию
+            const preloadImage = new Image();
+
+            preloadImage.src = newImage;
+
+            preloadImage.onload = () => {
+
+                experienceImage.classList.add("is-changing");
+
+                experienceImage.src = newImage;
+
+                experienceImage.onload = () => {
+                    experienceImage.classList.remove("is-changing");
+                };
+
+            };
+
+        });
+
+    });
+
+});
+
+
+
