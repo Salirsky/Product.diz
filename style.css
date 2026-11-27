@@ -304,3 +304,283 @@ transform:
         height: auto;
     }
 }
+
+
+/* ======================================
+   EXPERIENCE CARD
+====================================== */
+
+.experience {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.experience-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.experience-header h2 {
+    margin: 0;
+}
+
+.experience-total {
+    font-size: 13px;
+    opacity: 0.55;
+    white-space: nowrap;
+}
+
+
+/* Experience list */
+
+.experience-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.experience-item {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+.experience-item:first-child {
+    border-top: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+
+/* Summary */
+
+.experience-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    padding: 20px 0;
+
+    cursor: pointer;
+    list-style: none;
+}
+
+.experience-summary::-webkit-details-marker {
+    display: none;
+}
+
+.experience-summary::marker {
+    content: "";
+}
+
+.experience-main {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.experience-period {
+    font-size: 12px;
+    opacity: 0.55;
+    letter-spacing: 0.03em;
+}
+
+.experience-main h3 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.experience-company {
+    font-size: 14px;
+    opacity: 0.65;
+}
+
+.experience-role-note {
+    font-size: 12px;
+    opacity: 0.5;
+    margin-top: 2px;
+}
+
+
+/* Expand / collapse icon */
+
+.experience-toggle {
+    position: relative;
+    flex-shrink: 0;
+
+    width: 28px;
+    height: 28px;
+
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 50%;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.experience-toggle::before,
+.experience-toggle::after {
+    content: "";
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: 10px;
+    height: 1px;
+
+    background: currentColor;
+
+    transform: translate(-50%, -50%);
+}
+
+.experience-toggle::after {
+    transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.experience-item[open] .experience-toggle {
+    transform: rotate(45deg);
+}
+
+
+/* Hover */
+
+@media (hover: hover) {
+
+    .experience-summary:hover .experience-toggle {
+        background: rgba(0, 0, 0, 0.05);
+        border-color: rgba(0, 0, 0, 0.3);
+    }
+
+    .experience-summary:hover .experience-main h3 {
+        opacity: 0.7;
+    }
+
+}
+
+
+/* Expanded content */
+
+.experience-details {
+    padding: 0 42px 22px 0;
+
+    font-size: 14px;
+    line-height: 1.65;
+
+    opacity: 0.8;
+
+    animation: experienceReveal 0.25s ease;
+}
+
+.experience-details p {
+    margin: 0 0 12px;
+}
+
+.experience-details ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.experience-details li {
+    margin-bottom: 8px;
+}
+
+.experience-details li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Tools */
+
+.experience-tools {
+    margin-top: 16px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.experience-tools strong {
+    font-weight: 600;
+}
+
+
+/* Opening animation */
+
+@keyframes experienceReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 0.8;
+        transform: translateY(0);
+    }
+}
+
+
+/* ======================================
+   PROJECT CARD
+====================================== */
+
+.project-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.project-eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    opacity: 0.55;
+}
+
+.project-content h3 {
+    margin: 0;
+}
+
+.project-content p {
+    margin: 0;
+}
+
+
+/* ======================================
+   RESPONSIVE
+====================================== */
+
+@media (max-width: 600px) {
+
+    .experience {
+        gap: 18px;
+    }
+
+    .experience-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .experience-summary {
+        padding: 17px 0;
+        gap: 12px;
+    }
+
+    .experience-main h3 {
+        font-size: 16px;
+    }
+
+    .experience-details {
+        padding-right: 0;
+        font-size: 13px;
+    }
+
+    .experience-toggle {
+        width: 25px;
+        height: 25px;
+    }
+
+}
+
