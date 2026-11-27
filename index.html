@@ -1,139 +1,169 @@
-<!-- Объявление типа документа HTML5 -->
-<!DOCTYPE html>
 
-<!-- Корневой элемент страницы -->
+<!DOCTYPE html>
 <html lang="ru">
 
 <head>
-
-    <!-- Кодировка страницы -->
     <meta charset="UTF-8">
-
-    <!-- Адаптация под мобильные устройства -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- SEO-описание -->
-    <meta name="description" content="Портфолио продуктового дизайнера">
+    <meta name="description" content="Портфолио продуктового дизайнера с инженерным бэкграундом">
+    <meta name="author" content="Имя Фамилия">
 
-    <!-- Имя автора -->
-    <meta name="author" content="Марина Белова">
+    <title>Марина Белова • Дизайн-инженер</title>
 
-    <!-- Заголовок вкладки браузера -->
-    <title>Марина Белова • Продуктовый дизайнер</title>
-
-    <!-- Подключение CSS -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- Предварительное подключение Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
+    <!-- Подключение Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<!-- Предварительное подключение домена шрифтов -->
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Roboto+Slab:wght@400;500&display=swap"
+          rel="stylesheet">
 
-<!-- Подключение IBM Plex Sans -->
-<link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet"
->
-    
-<!-- Добавляем favicon -->
-<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
-
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
 </head>
 
 <body>
 
-    <!-- Контейнер анимированного фона -->
+    <!-- Фон -->
     <div class="background-gradient"></div>
-
-    <!-- Анимированная сетка -->
     <canvas id="mesh-canvas"></canvas>
+    <div class="noise"></div>
 
-    <!-- Основной контейнер страницы -->
+
+    <!-- Основной контейнер -->
     <main class="container">
 
-        <!-- Шапка -->
-        <header class="hero">
 
-            <!-- Заголовок -->
-            <h1>Марина Белова • Продуктовый дизайнер</h1>
+        <!-- ======================================
+             HEADER
+        ======================================= -->
+
+        <header class="site-header" id="contacts">
+
+            <!-- Логотип -->
+            <a href="#" class="logo">
+
+                <img
+                    src="img/Logo-photo.png"
+                    alt="Фотография"
+                    class="logo-image"
+                >
+
+                <span class="logo-text">
+                    <strong>Марина Белова</strong>
+                    <span>Дизайн-инженер</span>
+                </span>
+
+            </a>
+
+
+            <!-- Навигация -->
+            <nav class="main-nav" aria-label="Основная навигация">
+
+                <a href="#about">Обо мне</a>
+                <a href="#works">Кейсы</a>
+                <a href="#contacts-footer">Контакты</a>
+
+            </nav>
+
 
             <!-- Контакты -->
-            <!-- <div class="contacts">
+            <div class="header-contacts">
 
-                 <div class="contact">
-                    <img
-                    src="img/icon-tg.svg"
-                    alt="Иконка Telegram"
-                    class="icon"
-                    >
-                    <a href="https://t.me/@Salirsky" target="_blank">
-                    @Salirsky
-                    </a>
-                </div>
+                <a href="https://t.me/USERNAME"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Telegram">
 
-                <div class="contact">
-                    <img
-                    src="img/icon-mail.svg"
-                    alt="Иконка письма"
-                    class="icon"
-                    >
-                    <a href="mailto:belova-m-a@mail.ru">
-                    belova-m-a@mail.ru
-                    </a>
-                </div>
+                    <img src="img/icon-tg.svg" alt="">
 
-            </div> -->
+                </a>
+
+                <a href="mailto:EMAIL@example.com"
+                   aria-label="Электронная почта">
+
+                    <img src="img/icon-mail.svg" alt="">
+
+                </a>
+
+            </div>
 
         </header>
 
-        <!-- Bento Grid -->
-        <section class="bento-grid">
 
-            <!-- Карточка "О себе" -->
+
+        <!-- ======================================
+             HERO
+        ======================================= -->
+
+        <section class="hero">
+
+            <h1>
+                Привет! Я Марина, дизайн-инженер:
+                проектирую интерфейсы
+                и делаю их живыми
+            </h1>
+
+        </section>
+
+
+
+        <!-- ======================================
+             INTRO / BENTO GRID
+        ======================================= -->
+
+        <section class="intro-grid" id="about">
+
+
+            <!-- ОБО МНЕ -->
+
             <article class="card about">
 
-                <!-- Фото -->
                 <img
-                    src="img/Marina-02.png"
+                    src="img/About-me-photo.png"
                     alt="Фото дизайнера"
                     class="profile-image"
                 >
 
-                <!-- Текст -->
                 <div class="about-content">
 
-                    <h2>О себе</h2>
+                    <h2>Обо мне</h2>
 
-            <p>
-                Привет! Я продуктовый дизайнер с инженерным
-                бэкграундом. Проектирую пользовательские
-                интерфейсы, в том числе для сложных
-                технических и B2B-продуктов.
-            </p>
+                    <p>
+                        Я продуктовый дизайнер с инженерным
+                        бэкграундом. Проектирую пользовательские
+                        интерфейсы, в том числе для сложных
+                        технических и B2B-продуктов.
+                    </p>
 
-            <p>
-                В дизайне с 2022 года. Работала над
-                корпоративными продуктами, промышленными
-                и техническими интерфейсами. Есть опыт
-                проектирования сложных систем, создания
-                дизайн-систем и взаимодействия с командами
-                разработки.
-            </p>
+                    <p>
+                        В дизайне с 2022 года. Работала над
+                        корпоративными продуктами, промышленными
+                        и техническими интерфейсами. Есть опыт
+                        проектирования сложных систем, создания
+                        дизайн-систем и взаимодействия с командами
+                        разработки.
+                    </p>
 
-            <p>
-                До перехода в дизайн около 10 лет работала
-                инженером-конструктором в авиационной отрасли.
-                Этот опыт сформировал мой подход к работе:
-                <strong>системное мышление, внимание к деталям,
-                аналитика и понимание технических ограничений.</strong>
-            </p>
+                    <p>
+                        До перехода в дизайн около 10 лет работала
+                        инженером-конструктором в авиационной отрасли.
+                        Этот опыт сформировал мой подход к работе:
+                        <strong>
+                            системное мышление, внимание к деталям,
+                            аналитика и понимание технических ограничений.
+                        </strong>
+                    </p>
 
                 </div>
 
             </article>
 
-            <!-- Карточка навыков -->
+
+
+            <!-- НАВЫКИ -->
+
             <article class="card skills">
 
                 <h2>Навыки</h2>
@@ -141,483 +171,754 @@
                 <div class="skills-list">
 
                     <div>
-                <strong>UX-исследования:</strong>
-                Анализ аудитории и конкурентов,
-                выявление пользовательских потребностей,
-                тестирование прототипов
-            </div>
+                        <strong>UX-исследования:</strong>
+                        Анализ аудитории и конкурентов,
+                        выявление пользовательских потребностей,
+                        тестирование прототипов
+                    </div>
 
-            <div>
-                <strong>Проектирование:</strong>
-                User Flow, информационная архитектура,
-                сценарии взаимодействия, прототипирование,
-                проектирование сложных интерфейсов
-            </div>
+                    <div>
+                        <strong>Проектирование:</strong>
+                        User Flow, информационная архитектура,
+                        сценарии взаимодействия, прототипирование,
+                        проектирование сложных интерфейсов
+                    </div>
 
-            <div>
-                <strong>UI и дизайн-системы:</strong>
-                Figma, Design Systems, Atomic Design,
-                UI-Kit, Auto Layout, Variables,
-                адаптивный дизайн, дизайн-ревью
-            </div>
+                    <div>
+                        <strong>UI и дизайн-системы:</strong>
+                        Figma, Design Systems, Atomic Design,
+                        UI-Kit, Auto Layout, Variables,
+                        адаптивный дизайн, дизайн-ревью
+                    </div>
 
-            <div>
-                <strong>Технические навыки:</strong>
-                HTML, CSS, JavaScript,
-                понимание принципов разработки,
-                техническая документация
-            </div>
+                    <div>
+                        <strong>Технические навыки:</strong>
+                        HTML, CSS, JavaScript,
+                        понимание принципов разработки,
+                        техническая документация
+                    </div>
 
-            <div>
-                <strong>Командная работа:</strong>
-                Взаимодействие с разработчиками,
-                декомпозиция задач, согласование решений,
-                Jira, Confluence, Яндекс.Трекер
-            </div>
+                    <div>
+                        <strong>Командная работа:</strong>
+                        Взаимодействие с разработчиками,
+                        декомпозиция задач, согласование решений,
+                        Jira, Confluence, Яндекс.Трекер
+                    </div>
 
                 </div>
 
             </article>
 
-            
-            
+
+
             <!-- ======================================
-         CARD 3 — EXPERIENCE
-    ======================================= -->
-    <article class="card experience">
+                 EXPERIENCE
+            ======================================= -->
 
-        <div class="experience-header">
-            <h2>Опыт работы</h2>
-            <span class="experience-total">
-                2012 — настоящее время
-            </span>
-        </div>
+            <article class="card experience" id="experience">
 
-        <div class="experience-list">
+                <div class="experience-header">
+
+                    <h2>Опыт работы</h2>
+
+                    <span class="experience-total">
+                        2012 — настоящее время
+                    </span>
+
+                </div>
 
 
-            <!-- CURRENT DEVELOPMENT -->
-            <details class="experience-item">
+                <div class="experience-body">
 
-                <summary class="experience-summary">
+                    <!-- Список мест работы -->
 
-                    <div class="experience-main">
-                        <span class="experience-period">
-                            2025 — настоящее время
-                        </span>
+                    <div class="experience-list">
 
-                        <h3>Продуктовый дизайнер</h3>
 
-                        <span class="experience-company">
-                            Профессиональное развитие
-                        </span>
+                        <!-- CURRENT DEVELOPMENT -->
+
+                        <details class="experience-item" open
+                                 data-image="img/work1.jpg">
+
+                            <summary class="experience-summary">
+
+                                <div class="experience-main">
+
+                                    <span class="experience-period">
+                                        2025 — настоящее время
+                                    </span>
+
+                                    <h3>Продуктовый дизайнер</h3>
+
+                                    <span class="experience-company">
+                                        Профессиональное развитие
+                                    </span>
+
+                                </div>
+
+                                <span class="experience-toggle"
+                                      aria-hidden="true"></span>
+
+                            </summary>
+
+
+                            <div class="experience-details">
+
+                                <p>
+                                    Развиваю компетенции в продуктовом
+                                    дизайне, UX-исследованиях и системном
+                                    проектировании интерфейсов.
+                                </p>
+
+                                <ul>
+
+                                    <li>
+                                        Обучение продуктовому дизайну
+                                        в Formfactor.
+                                    </li>
+
+                                    <li>
+                                        Изучение методов UX-исследований,
+                                        анализа пользовательских сценариев
+                                        и проверки дизайн-гипотез.
+                                    </li>
+
+                                    <li>
+                                        Разработка концепции рабочего места
+                                        сотрудника производства в рамках
+                                        самостоятельного MES-проекта.
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+                        </details>
+
+
+
+                        <!-- OPEN DEVELOPMENTS -->
+
+                        <details class="experience-item"
+                                 data-image="img/work2.jpg">
+
+                            <summary class="experience-summary">
+
+                                <div class="experience-main">
+
+                                    <span class="experience-period">
+                                        2024 — 2025
+                                    </span>
+
+                                    <h3>UX/UI-дизайнер</h3>
+
+                                    <span class="experience-company">
+                                        ООО «Центр Открытых Разработок»
+                                    </span>
+
+                                </div>
+
+                                <span class="experience-toggle"
+                                      aria-hidden="true"></span>
+
+                            </summary>
+
+
+                            <div class="experience-details">
+
+                                <p>
+                                    Проектирование веб-интерфейса системы
+                                    управления жизненным циклом серверного
+                                    оборудования.
+                                </p>
+
+                                <ul>
+
+                                    <li>
+                                        Спроектировала более 60 экранов
+                                        и 100 модальных окон в Figma.
+                                    </li>
+
+                                    <li>
+                                        Разработала дизайн-систему
+                                        с нуля на основе существующего
+                                        визуального стиля и специфики продукта.
+                                    </li>
+
+                                    <li>
+                                        Организовала еженедельные проверки
+                                        интерактивных прототипов совместно
+                                        с командой разработки.
+                                    </li>
+
+                                    <li>
+                                        Внесла более 70 улучшений по итогам
+                                        тестирования, что помогло сократить
+                                        количество доработок на этапе разработки.
+                                    </li>
+
+                                    <li>
+                                        Адаптировала интерфейсы под
+                                        изменяющиеся требования проекта.
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+                        </details>
+
+
+
+                        <!-- DEFINE SOFT -->
+
+                        <details class="experience-item"
+                                 data-image="img/work3.jpg">
+
+                            <summary class="experience-summary">
+
+                                <div class="experience-main">
+
+                                    <span class="experience-period">
+                                        2023 — 2024
+                                    </span>
+
+                                    <h3>UX/UI-дизайнер</h3>
+
+                                    <span class="experience-company">
+                                        ООО «Дефайн Софт»
+                                    </span>
+
+                                </div>
+
+                                <span class="experience-toggle"
+                                      aria-hidden="true"></span>
+
+                            </summary>
+
+
+                            <div class="experience-details">
+
+                                <ul>
+
+                                    <li>
+                                        Провела предварительные исследования:
+                                        брифинг, анализ целевой аудитории
+                                        и конкурентов.
+                                    </li>
+
+                                    <li>
+                                        Разработала фирменный стиль компании,
+                                        логотипы #defineSOFT и продукта GIP.
+                                    </li>
+
+                                    <li>
+                                        Спроектировала интерактивный прототип
+                                        и дизайн корпоративного сайта.
+                                    </li>
+
+                                    <li>
+                                        Создала и поддерживала дизайн-систему
+                                        в ходе проекта.
+                                    </li>
+
+                                    <li>
+                                        Спроектировала интерфейс конструктора
+                                        продукта GIP для упрощения выбора
+                                        конфигурации пользователем.
+                                    </li>
+
+                                    <li>
+                                        Адаптировала интерфейсы
+                                        под мобильные устройства.
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+                        </details>
+
+
+
+                        <!-- PROMEQUIP -->
+
+                        <details class="experience-item"
+                                 data-image="img/work4.jpg">
+
+                            <summary class="experience-summary">
+
+                                <div class="experience-main">
+
+                                    <span class="experience-period">
+                                        2022 — 2023
+                                    </span>
+
+                                    <h3>UX/UI-дизайнер</h3>
+
+                                    <span class="experience-company">
+                                        ВКО Символ · Проект PromEquip
+                                    </span>
+
+                                </div>
+
+                                <span class="experience-toggle"
+                                      aria-hidden="true"></span>
+
+                            </summary>
+
+
+                            <div class="experience-details">
+
+                                <p>
+                                    Проектирование интерфейса промышленного
+                                    маркетплейса.
+                                </p>
+
+                                <ul>
+
+                                    <li>
+                                        Провела исследования: брифинг,
+                                        анализ целевой аудитории
+                                        и конкурентных решений.
+                                    </li>
+
+                                    <li>
+                                        Разработала и согласовала
+                                        дизайн-концепцию продукта.
+                                    </li>
+
+                                    <li>
+                                        Спроектировала карту сайта
+                                        на основе анализа legacy-материалов
+                                        и требований заказчика.
+                                    </li>
+
+                                    <li>
+                                        Участвовала в подготовке
+                                        технического задания.
+                                    </li>
+
+                                    <li>
+                                        Создала дизайн-систему
+                                        и ключевые экраны интерфейса.
+                                    </li>
+
+                                    <li>
+                                        Адаптировала интерфейсы
+                                        под мобильные устройства.
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+                        </details>
+
+
+
+                        <!-- ENGINEERING -->
+
+                        <details class="experience-item engineering-experience"
+                                 data-image="img/work5.jpg">
+
+                            <summary class="experience-summary">
+
+                                <div class="experience-main">
+
+                                    <span class="experience-period">
+                                        2012 — 2022
+                                    </span>
+
+                                    <h3>Инженер-конструктор</h3>
+
+                                    <span class="experience-company">
+                                        ПАО «ОАК» · ОКБ Сухого
+                                    </span>
+
+                                    <span class="experience-role-note">
+                                        Техник → Инженер → Инженер III категории
+                                    </span>
+
+                                </div>
+
+                                <span class="experience-toggle"
+                                      aria-hidden="true"></span>
+
+                            </summary>
+
+
+                            <div class="experience-details">
+
+                                <p>
+                                    Разработка технических решений
+                                    и конструкторской документации
+                                    для систем электроснабжения воздушных судов.
+                                </p>
+
+                                <ul>
+
+                                    <li>
+                                        Анализировала технические требования
+                                        и особенности оборудования,
+                                        определяла варианты его размещения
+                                        и подключения.
+                                    </li>
+
+                                    <li>
+                                        Разрабатывала технические решения
+                                        и конструкторскую документацию
+                                        с учётом нормативных требований.
+                                    </li>
+
+                                    <li>
+                                        Декомпозировала технические задачи
+                                        и формировала задания для конструкторов
+                                        смежной специализации.
+                                    </li>
+
+                                    <li>
+                                        Координировала выполнение инженерных
+                                        работ, консультировала исполнителей
+                                        и согласовывала изменения.
+                                    </li>
+
+                                    <li>
+                                        Проверяла разработанные конструкции
+                                        на соответствие принципиальным
+                                        электрическим схемам.
+                                    </li>
+
+                                    <li>
+                                        Выявляла и совместно с исполнителями
+                                        устраняла несоответствия, взаимодействовала
+                                        с производством для уточнения фактического
+                                        устройства оборудования.
+                                    </li>
+
+                                    <li>
+                                        Участвовала в согласовании технических
+                                        решений и формировании комплектов
+                                        конструкторской документации.
+                                    </li>
+
+                                </ul>
+
+
+                                <div class="experience-tools">
+
+                                    <strong>Инструменты:</strong>
+                                    AutoCAD, ElectriCS, Siemens Teamcenter,
+                                    Unigraphics NX
+
+                                </div>
+
+                            </div>
+
+                        </details>
+
+
                     </div>
 
-                    <span class="experience-toggle"
-                          aria-hidden="true"></span>
 
-                </summary>
+                    <!-- Фотография опыта работы -->
 
-                <div class="experience-details">
+                    <div class="experience-visual">
 
-                    <p>
-                        Развиваю компетенции в продуктовом
-                        дизайне, UX-исследованиях и системном
-                        проектировании интерфейсов.
-                    </p>
+                        <img
+                            src="img/work1.jpg"
+                            alt="Иллюстрация к опыту работы"
+                            class="experience-image"
+                            id="experienceImage"
+                        >
 
-                    <ul>
-                        <li>
-                            Обучение продуктовому дизайну
-                            в Formfactor.
-                        </li>
-
-                        <li>
-                            Изучение методов UX-исследований,
-                            анализа пользовательских сценариев
-                            и проверки дизайн-гипотез.
-                        </li>
-
-                        <li>
-                            Разработка концепции рабочего места
-                            сотрудника производства в рамках
-                            самостоятельного MES-проекта.
-                        </li>
-                    </ul>
-
-                </div>
-
-            </details>
-
-
-            <!-- OPEN DEVELOPMENTS -->
-            <details class="experience-item">
-
-                <summary class="experience-summary">
-
-                    <div class="experience-main">
-                        <span class="experience-period">
-                            2024 — 2025
-                        </span>
-
-                        <h3>UX/UI-дизайнер</h3>
-
-                        <span class="experience-company">
-                            ООО «Центр Открытых Разработок»
-                        </span>
-                    </div>
-
-                    <span class="experience-toggle"
-                          aria-hidden="true"></span>
-
-                </summary>
-
-                <div class="experience-details">
-
-                    <p>
-                        Проектирование веб-интерфейса системы
-                        управления жизненным циклом серверного
-                        оборудования.
-                    </p>
-
-                    <ul>
-                        <li>
-                            Спроектировала более 60 экранов
-                            и 100 модальных окон в Figma.
-                        </li>
-
-                        <li>
-                            Разработала дизайн-систему
-                            с нуля на основе существующего
-                            визуального стиля и специфики продукта.
-                        </li>
-
-                        <li>
-                            Организовала еженедельные проверки
-                            интерактивных прототипов совместно
-                            с командой разработки.
-                        </li>
-
-                        <li>
-                            Внесла более 70 улучшений по итогам
-                            тестирования, что помогло сократить
-                            количество доработок на этапе разработки.
-                        </li>
-
-                        <li>
-                            Адаптировала интерфейсы под
-                            изменяющиеся требования проекта.
-                        </li>
-                    </ul>
-
-                </div>
-
-            </details>
-
-
-            <!-- DEFINE SOFT -->
-            <details class="experience-item">
-
-                <summary class="experience-summary">
-
-                    <div class="experience-main">
-                        <span class="experience-period">
-                            2023 — 2024
-                        </span>
-
-                        <h3>UX/UI-дизайнер</h3>
-
-                        <span class="experience-company">
-                            ООО «Дефайн Софт»
-                        </span>
-                    </div>
-
-                    <span class="experience-toggle"
-                          aria-hidden="true"></span>
-
-                </summary>
-
-                <div class="experience-details">
-
-                    <ul>
-                        <li>
-                            Провела предварительные исследования:
-                            брифинг, анализ целевой аудитории
-                            и конкурентов.
-                        </li>
-
-                        <li>
-                            Разработала фирменный стиль компании,
-                            логотипы #defineSOFT и продукта GIP.
-                        </li>
-
-                        <li>
-                            Спроектировала интерактивный прототип
-                            и дизайн корпоративного сайта.
-                        </li>
-
-                        <li>
-                            Создала и поддерживала дизайн-систему
-                            в ходе проекта.
-                        </li>
-
-                        <li>
-                            Спроектировала интерфейс конструктора
-                            продукта GIP для упрощения выбора
-                            конфигурации пользователем.
-                        </li>
-
-                        <li>
-                            Адаптировала интерфейсы
-                            под мобильные устройства.
-                        </li>
-                    </ul>
-
-                </div>
-
-            </details>
-
-
-            <!-- PROMEQUIP -->
-            <details class="experience-item">
-
-                <summary class="experience-summary">
-
-                    <div class="experience-main">
-                        <span class="experience-period">
-                            2022 — 2023
-                        </span>
-
-                        <h3>UX/UI-дизайнер</h3>
-
-                        <span class="experience-company">
-                            ВКО Символ · Проект PromEquip
-                        </span>
-                    </div>
-
-                    <span class="experience-toggle"
-                          aria-hidden="true"></span>
-
-                </summary>
-
-                <div class="experience-details">
-
-                    <p>
-                        Проектирование интерфейса промышленного
-                        маркетплейса.
-                    </p>
-
-                    <ul>
-                        <li>
-                            Провела исследования: брифинг,
-                            анализ целевой аудитории
-                            и конкурентных решений.
-                        </li>
-
-                        <li>
-                            Разработала и согласовала
-                            дизайн-концепцию продукта.
-                        </li>
-
-                        <li>
-                            Спроектировала карту сайта
-                            на основе анализа legacy-материалов
-                            и требований заказчика.
-                        </li>
-
-                        <li>
-                            Участвовала в подготовке
-                            технического задания.
-                        </li>
-
-                        <li>
-                            Создала дизайн-систему
-                            и ключевые экраны интерфейса.
-                        </li>
-
-                        <li>
-                            Адаптировала интерфейсы
-                            под мобильные устройства.
-                        </li>
-                    </ul>
-
-                </div>
-
-            </details>
-
-
-            <!-- ENGINEERING -->
-            <details class="experience-item engineering-experience">
-
-                <summary class="experience-summary">
-
-                    <div class="experience-main">
-                        <span class="experience-period">
-                            2012 — 2022
-                        </span>
-
-                        <h3>Инженер-конструктор</h3>
-
-                        <span class="experience-company">
-                            ПАО «ОАК» · ОКБ Сухого
-                        </span>
-
-                        <span class="experience-role-note">
-                            Техник → Инженер → Инженер III категории
-                        </span>
-                    </div>
-
-                    <span class="experience-toggle"
-                          aria-hidden="true"></span>
-
-                </summary>
-
-                <div class="experience-details">
-
-                    <p>
-                        Разработка технических решений
-                        и конструкторской документации
-                        для систем электроснабжения воздушных судов.
-                    </p>
-
-                    <ul>
-                        <li>
-                            Анализировала технические требования
-                            и особенности оборудования,
-                            определяла варианты его размещения
-                            и подключения.
-                        </li>
-
-                        <li>
-                            Разрабатывала технические решения
-                            и конструкторскую документацию
-                            с учётом нормативных требований.
-                        </li>
-
-                        <li>
-                            Декомпозировала технические задачи
-                            и формировала задания для конструкторов
-                            смежной специализации.
-                        </li>
-
-                        <li>
-                            Координировала выполнение инженерных
-                            работ, консультировала исполнителей
-                            и согласовывала изменения.
-                        </li>
-
-                        <li>
-                            Проверяла разработанные конструкции
-                            на соответствие принципиальным
-                            электрическим схемам.
-                        </li>
-
-                        <li>
-                            Выявляла и совместно с исполнителями
-                            устраняла несоответствия, взаимодействовала
-                            с производством для уточнения фактического
-                            устройства оборудования.
-                        </li>
-
-                        <li>
-                            Участвовала в согласовании технических
-                            решений и формировании комплектов
-                            конструкторской документации.
-                        </li>
-                    </ul>
-
-                    <div class="experience-tools">
-                        <strong>Инструменты:</strong>
-                        AutoCAD, ElectriCS, Siemens Teamcenter,
-                        Unigraphics NX
                     </div>
 
                 </div>
 
-            </details>
-
-        </div>
-
-    </article>
-            
-            
-            
-            
-            <!-- Кейс №1 -->
-            <a href="case1.html" class="card project">
-
-                <img
-                    src="img/case1.jpg"
-                    alt="Кейс 1"
-                    class="project-image"
-                >
-
-                <h3>Кейс 1</h3>
-
-                <p>
-                    Рабочее место в MES для сборщика коммутационного оборудования.
-                </p>
-
-                <div class="tags">
-                    <span>MES</span>
-                    <span>B2B</span>
-                    <span>Проектирование</span>
-                    <span>Производственные метрики</span>
-                </div>
-
-            </a>
-
-            <!-- Кейс №2 -->
-            <a href="case2.html" class="card project">
-
-                <img
-                    src="img/case2.jpg"
-                    alt="Кейс 2"
-                    class="project-image"
-                >
-
-                <h3>Кейс 2</h3>
-
-                <p>
-                    Краткое описание кейса.
-                </p>
-
-                <div class="tags">
-                    <span>Product Design</span>
-                    <span>Research</span>
-                </div>
-
-            </a>
-
-            <!-- Кейс №3 -->
-            <!-- <a href="case3.html" class="card project">
-
-                <img
-                    src="img/case3.jpg"
-                    alt="Кейс 3"
-                    class="project-image"
-                >
-
-                <h3>Кейс 3</h3>
-
-                <p>
-                    Краткое описание кейса.
-                </p>
-
-                <div class="tags">
-                    <span>Enterprise</span>
-                    <span>UI</span>
-                </div>
-
-            </a> -->
+            </article>
 
         </section>
 
+
+
+        <!-- ======================================
+             CURRENT WORKS
+        ======================================= -->
+
+        <section class="works-section" id="works">
+
+            <h2 class="section-title">
+                Актуальные работы
+            </h2>
+
+
+            <div class="works-grid">
+
+
+                <!-- CASE 1 -->
+
+                <article class="card project">
+
+                    <img
+                        src="img/case1.jpg"
+                        alt="Рабочее место в MES"
+                        class="project-image"
+                    >
+
+                    <div class="project-content">
+
+                        <h3>
+                            Рабочее место в MES для сборщика
+                            телекоммуникационного оборудования
+                        </h3>
+
+                        <div class="tags">
+
+                            <span>MES</span>
+                            <span>B2B</span>
+                            <span>Проектирование</span>
+                            <span>Производственные метрики</span>
+
+                        </div>
+
+                        <div class="project-links">
+
+                            <a href="prototype.html">
+                                Потыкать в прототип
+                            </a>
+
+                            <a href="case1.html">
+                                Почитать, как я его проектировала
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- CASE 2 -->
+
+                <article class="card project">
+
+                    <img
+                        src="img/case2.jpg"
+                        alt="Превью второго проекта"
+                        class="project-image"
+                    >
+
+                    <div class="project-content">
+
+                        <h3>Следующий кейс</h3>
+
+                        <p>
+                            Краткое описание кейса.
+                        </p>
+
+                        <div class="tags">
+
+                            <span>Product Design</span>
+                            <span>Research</span>
+
+                        </div>
+
+                        <a href="case2.html" class="project-link">
+                            Ссылка на проект
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- CASE 3 -->
+
+                <article class="card project">
+
+                    <img
+                        src="img/case3.jpg"
+                        alt="Превью третьего проекта"
+                        class="project-image"
+                    >
+
+                    <div class="project-content">
+
+                        <h3>Следующий кейс</h3>
+
+                        <p>
+                            Краткое описание кейса.
+                        </p>
+
+                        <div class="tags">
+
+                            <span>Enterprise</span>
+                            <span>UI</span>
+
+                        </div>
+
+                        <a href="case3.html" class="project-link">
+                            Ссылка на проект
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ======================================
+             CONCEPTS
+        ======================================= -->
+
+        <section class="concepts-section">
+
+            <h2 class="section-title">
+                Концепты
+            </h2>
+
+
+            <div class="concepts-carousel">
+
+                <div class="concepts-track">
+
+
+                    <!-- Оригинальные изображения -->
+
+                    <div class="concept-item">
+                        <img src="img/concept1.jpg" alt="Концепт 1">
+                    </div>
+
+                    <div class="concept-item">
+                        <img src="img/concept2.jpg" alt="Концепт 2">
+                    </div>
+
+                    <div class="concept-item">
+                        <img src="img/concept3.jpg" alt="Концепт 3">
+                    </div>
+
+                    <div class="concept-item">
+                        <img src="img/concept4.jpg" alt="Концепт 4">
+                    </div>
+
+                    <div class="concept-item">
+                        <img src="img/concept5.jpg" alt="Концепт 5">
+                    </div>
+
+                    <div class="concept-item">
+                        <img src="img/concept6.jpg" alt="Концепт 6">
+                    </div>
+
+                    <div class="concept-item">
+                        <img src="img/concept7.jpg" alt="Концепт 7">
+                    </div>
+
+                    <div class="concept-item">
+                        <img src="img/concept8.jpg" alt="Концепт 8">
+                    </div>
+
+
+                    <!-- Дубликаты для бесшовной анимации -->
+
+                    <div class="concept-item" aria-hidden="true">
+                        <img src="img/concept1.jpg" alt="">
+                    </div>
+
+                    <div class="concept-item" aria-hidden="true">
+                        <img src="img/concept2.jpg" alt="">
+                    </div>
+
+                    <div class="concept-item" aria-hidden="true">
+                        <img src="img/concept3.jpg" alt="">
+                    </div>
+
+                    <div class="concept-item" aria-hidden="true">
+                        <img src="img/concept4.jpg" alt="">
+                    </div>
+
+                    <div class="concept-item" aria-hidden="true">
+                        <img src="img/concept5.jpg" alt="">
+                    </div>
+
+                    <div class="concept-item" aria-hidden="true">
+                        <img src="img/concept6.jpg" alt="">
+                    </div>
+
+                    <div class="concept-item" aria-hidden="true">
+                        <img src="img/concept7.jpg" alt="">
+                    </div>
+
+                    <div class="concept-item" aria-hidden="true">
+                        <img src="img/concept8.jpg" alt="">
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ======================================
+             FOOTER
+        ======================================= -->
+
+        <footer class="site-footer" id="contacts-footer">
+
+            <a href="#" class="footer-logo">
+
+                <img
+                    src="img/Logo-photo.png"
+                    alt="Фотография"
+                    class="footer-logo-image"
+                >
+
+                <span class="logo-text">
+                    <strong>Имя Фамилия</strong>
+                    <span>Дизайн-инженер</span>
+                </span>
+
+            </a>
+
+
+            <div class="footer-contacts">
+
+                <a href="https://t.me/USERNAME"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Telegram">
+
+                    <img src="img/icon-tg.svg" alt="">
+
+                </a>
+
+                <a href="mailto:EMAIL@example.com"
+                   aria-label="Электронная почта">
+
+                    <img src="img/icon-mail.svg" alt="">
+
+                </a>
+
+            </div>
+
+        </footer>
+
+
     </main>
 
-    <!-- Подключение JavaScript -->
+
+    <!-- JavaScript -->
     <script src="script.js"></script>
 
 </body>
-
 </html>
